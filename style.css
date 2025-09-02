@@ -1,0 +1,110 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+}
+
+.container{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+header{
+    background-color: rgba(40, 40, 41, 1);
+}
+
+footer{
+    background-color: rgba(40, 40, 41, 1); 
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    margin-top: 102px;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+}
+
+ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+
+    font-family: inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+h1{
+width: 743px;
+
+font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 88px;
+line-height: 93px;
+letter-spacing: 0%;
+text-align: center;
+display: flex;
+margin: 114px auto;
+}
+
+.card{
+    width: 393px;
+    height: 396px;
+    border-radius: 20px;
+}
+
+.card{
+    text-align: center;
+    display: flex;
+    align-items: center; 
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.section-two{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
